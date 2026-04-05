@@ -6,11 +6,11 @@ Gem::Specification.new do |spec|
   spec.name          = "xlock"
   spec.version       = XLock::VERSION
   spec.authors       = ["x-lock"]
-  spec.email         = ["support@x-lock.dev"]
+  spec.email         = ["support@x-lock.cloud"]
 
   spec.summary       = "x-lock bot protection middleware for Ruby"
   spec.description   = "Server-side token verification and Rack/Rails middleware for x-lock bot protection."
-  spec.homepage      = "https://x-lock.dev"
+  spec.homepage      = "https://x-lock.cloud"
   spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 2.7"
